@@ -1,0 +1,6 @@
+{
+  "name": "RoutineFlow",
+  "description": "Offline bilingual Arabic/English daily routine manager with guided step-by-step focus timer, templates, streaks, and activity stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
