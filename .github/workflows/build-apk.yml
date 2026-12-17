@@ -31,6 +31,11 @@ jobs:
       - name: Create debug signing key
         run: keytool -genkeypair -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -dname "CN=Android Debug,O=Android,C=US" -keyalg RSA -keysize 2048 -validity 10000
 
+      - name: Create .env.example
+        run: |
+          echo "# GEMINI_API_KEY=MY_GEMINI_API_KEY" > .env.example
+          ls -la
+
       - name: Build debug APK
         run: bash ./gradlew --no-daemon assembleDebug
 
