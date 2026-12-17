@@ -20,3 +20,7 @@ View your app in AI Studio: https://ai.studio/apps/5ef5314e-e546-4dcf-be22-3a9d1
 5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
 6. Run the app on an emulator or physical device
 7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
+
+## Build a debug APK
+
+Run the **Build Android APK** workflow from the repository's Actions tab, or push a commit to `main`. Download the `routine-flow-debug-apk` artifact from the completed workflow run. This debug APK is signed with a generated debug key and is intended for testing, not Play Store release.
