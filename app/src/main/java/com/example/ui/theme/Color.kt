@@ -1,0 +1,41 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Dark Palette (RoutineFlow Midnight Navy)
+val DarkBackground = Color(0xFF0B1120)
+val DarkSurface = Color(0xFF131C31)
+val DarkSurfaceVariant = Color(0xFF1C2844)
+val DarkBorder = Color(0x2494A3B8)
+val DarkTextPrimary = Color(0xFFF1F5F9)
+val DarkTextMuted = Color(0xFF94A3B8)
+
+// Light Palette (RoutineFlow Crisp Slate)
+val LightBackground = Color(0xFFF1F5F9)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceVariant = Color(0xFFE2E8F0)
+val LightBorder = Color(0x1A0F172A)
+val LightTextPrimary = Color(0xFF0F172A)
+val LightTextMuted = Color(0xFF64748B)
+
+// Brand & Semantic Accents
+val IndigoPrimary = Color(0xFF6366F1)
+val IndigoPrimaryDark = Color(0xFF4F46E5)
+val IndigoLightText = Color(0xFF818CF8)
+val VioletAccent = Color(0xFF8B5CF6)
+val EmeraldSuccess = Color(0xFF10B981)
+val EmeraldContainerDark = Color(0x2910B981)
+val EmeraldContainerLight = Color(0x1F10B981)
+val AmberWarning = Color(0xFFF59E0B)
+val AmberTextDark = Color(0xFFFBBF24)
+val AmberTextLight = Color(0xFFD97706)
+val AmberContainer = Color(0x24F59E0B)
+val AmberBorder = Color(0x40F59E0B)
+val DangerRed = Color(0xFFEF4444)
+val DangerRedLight = Color(0xFFF87171)
+val DangerContainer = Color(0x26EF4444)
+val AccentSoftDark = Color(0x296366F1)
+val AccentSoftLight = Color(0x1F4F46E5)
+val HeatmapLevel1 = Color(0x596366F1)
+val HeatmapLevel2 = Color(0xA66366F1)
+val HeatmapLevel3 = Color(0xFF10B981)
